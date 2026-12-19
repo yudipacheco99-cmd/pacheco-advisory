@@ -3,12 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Pacheco &amp; Advisory Co. | Construction Finance &amp; Executive Advisory</title>
-  <meta name="description" content="Construction finance transformation, acquisition integration, outsourced financial leadership, owner’s representation, investor-side development oversight, controls, and executive advisory." />
+  <title>Pacheco Advisory Group | Accounting, Finance &amp; Tax</title>
+  <meta name="description" content="Accounting, finance setup, fractional controller support, and business and personal tax filings across industries. Construction specialization." />
   <meta name="theme-color" content="#18352b" />
-  <meta property="og:title" content="Pacheco &amp; Advisory Co. | Construction Finance Advisory" />
-  <meta property="og:description" content="We build the financial infrastructure your construction company needs—and teach your team to run it." />
+  <meta property="og:title" content="Pacheco Advisory Group | Accounting, Finance &amp; Tax" />
+  <meta property="og:description" content="Financial Foundation Build sets up or rebuilds finance processes. Accounting, financial leadership, and business and personal tax filings across industries." />
+  <meta property="og:site_name" content="Pacheco Advisory Group" />
+  <meta property="og:image" content="https://pachecoadvisory.com/apple-touch-icon.png" />
+  <meta property="og:image:alt" content="Pacheco Advisory Group PA monogram" />
   <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Pacheco Advisory Group | Accounting, Finance &amp; Tax" />
+  <meta name="twitter:description" content="Accounting and finance processes for established and growing businesses, plus business and personal tax filings. Construction specialization." />
+  <meta name="twitter:image" content="https://pachecoadvisory.com/apple-touch-icon.png" />
   <meta property="og:url" content="https://pachecoadvisory.com/" />
   <link rel="canonical" href="https://pachecoadvisory.com/" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
@@ -388,6 +395,19 @@
     .engagement.featured .engagement-price small { color: #afbeb3; }
     .pricing-note { margin: 18px 0 0; color: var(--muted); font-size: 11px; }
 
+
+    .foundation-scope { position: relative; z-index: 2; margin-top: 40px; padding: 36px; border: 1px solid var(--stone-300); background: var(--stone-50); }
+    .foundation-head h3 { max-width: 720px; margin: 0; color: var(--forest-900); font-family: "Fraunces", serif; font-size: clamp(1.9rem, 4vw, 3rem); font-weight: 500; line-height: 1.1; }
+    .foundation-head > p:last-child { max-width: 690px; margin: 18px 0 0; color: var(--muted); font-size: 14px; }
+    .foundation-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 32px; margin: 28px 0; }
+    .foundation-grid article { padding: 22px 0; border-top: 1px solid var(--stone-200); }
+    .foundation-grid h4 { margin: 0 0 9px; color: var(--forest-900); font-family: "Fraunces", serif; font-size: 22px; font-weight: 500; line-height: 1.2; }
+    .foundation-grid p, .foundation-boundary { margin: 0; color: var(--muted); font-size: 12px; }
+    .foundation-boundary { max-width: 960px; margin-top: 16px; }
+    .foundation-boundary strong { color: var(--forest-900); }
+    .foundation-scope .button { margin-top: 26px; }
+    .contact-meta dd { min-width: 0; overflow-wrap: anywhere; }
+
     .method { background: var(--stone-50); }
     .method-layout { display: grid; grid-template-columns: .82fr 1.18fr; gap: 84px; }
     .method-copy { align-self: start; position: sticky; top: 126px; }
@@ -407,7 +427,7 @@
     .verticals .eyebrow { color: var(--brass-light); }
     .vertical-grid { position: relative; z-index: 2; margin-top: 60px; display: grid; grid-template-columns: repeat(2, 1fr); border-top: 1px solid rgba(255,255,255,.14); border-left: 1px solid rgba(255,255,255,.14); }
     .vertical-card { min-height: 245px; padding: 34px; border-right: 1px solid rgba(255,255,255,.14); border-bottom: 1px solid rgba(255,255,255,.14); }
-    .vertical-card:last-child { grid-column: 1 / -1; min-height: 220px; }
+    .vertical-card:last-child:nth-child(odd) { grid-column: 1 / -1; min-height: 220px; }
     .vertical-card .v-num { color: var(--brass-light); font-family: "IBM Plex Mono", monospace; font-size: 9px; letter-spacing: .12em; }
     .vertical-card h3 { margin: 42px 0 11px; font-family: "Fraunces", serif; font-size: 28px; font-weight: 500; }
     .vertical-card p { max-width: 460px; margin: 0; color: #b8c4bb; font-size: 13px; }
@@ -629,6 +649,7 @@
     }
 
     @media (max-width: 820px) {
+      html, body { overflow-x: clip; }
       .section-pad { padding: 90px 0; }
       .nav-links {
         position: fixed;
@@ -695,6 +716,8 @@
       .outcome-grid, .vertical-grid, .credentials, .field-grid, .case-grid, .impact-grid { grid-template-columns: 1fr; }
       .impact-card { min-height: 225px; }
       .vertical-card:last-child { grid-column: auto; }
+      .foundation-scope { padding: 26px 20px; }
+      .foundation-grid { grid-template-columns: 1fr; }
       .luxury-case-facts { grid-template-columns: 1fr; }
       .luxury-case-fact, .luxury-case-fact:nth-child(even), .luxury-case-fact:nth-last-child(-n+2) { min-height: auto; border-right: 0; border-bottom: 1px solid rgba(255,255,255,.14); }
       .luxury-case-fact:last-child { border-bottom: 0; }
@@ -723,17 +746,73 @@
   </style>
   <script>document.documentElement.classList.add('js');</script>
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "ProfessionalService",
-    "name": "Pacheco & Advisory Co.",
-    "url": "https://pachecoadvisory.com/",
-    "email": "yudi@pachecoadvisory.com",
-    "description": "Construction finance transformation and executive advisory for owner-led, growing, and established construction companies.",
-    "areaServed": "Dallas–Fort Worth, Texas",
-    "founder": { "@type": "Person", "name": "Yudibeth Pacheco" },
-    "knowsLanguage": ["English", "Spanish"]
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Pacheco Advisory Group",
+  "url": "https://pachecoadvisory.com/",
+  "email": "yudibeth@pachecoadvisory.com",
+  "telephone": "+1-469-623-7844",
+  "description": "Accounting and finance setup, fractional controller support, and business and personal tax filings for established and growing businesses across industries, with construction specialization.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "4925 Davis Blvd, Suite 223",
+    "addressLocality": "North Richland Hills",
+    "addressRegion": "TX",
+    "postalCode": "76180",
+    "addressCountry": "US"
+  },
+  "areaServed": "Dallas–Fort Worth, Texas",
+  "founder": {
+    "@type": "Person",
+    "name": "Yudibeth Pacheco"
+  },
+  "knowsLanguage": [
+    "English",
+    "Spanish"
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Accounting, finance, and tax services",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Financial Foundation Build"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Fractional controller support"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Business tax filings"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Personal tax filings"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Investor-side development advisory"
+        }
+      }
+    ]
   }
+}
   </script>
 </head>
 <body>
@@ -741,8 +820,8 @@
 
   <header class="site-header" id="siteHeader">
     <div class="shell nav-row">
-      <a class="brand" href="#top" aria-label="Pacheco and Advisory Co. home">
-        <img class="brand-logo" src="pacheco-advisory-logo.svg" alt="Pacheco &amp; Advisory Co. — Construction Finance &amp; Executive Advisory" width="720" height="120" />
+      <a class="brand" href="#top" aria-label="Pacheco Advisory Group home">
+        <img class="brand-logo" src="pacheco-advisory-logo.svg" alt="Pacheco Advisory Group — Accounting, Finance &amp; Tax" width="720" height="120" />
       </a>
       <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
         <a href="#difference">Difference</a>
@@ -760,16 +839,16 @@
     <section class="hero" id="top">
       <div class="hero-shell">
         <div class="hero-copy reveal">
-          <p class="eyebrow">Finance transformation · Executive advisory · Construction</p>
-          <h1 class="display">Build the company on <em>financial ground</em> you can trust.</h1>
-          <p class="hero-lede">We design, repair, and strengthen the financial infrastructure behind construction companies—from foundational setup to enterprise-level controls, reporting, integrations, and outsourced financial leadership.</p>
+          <p class="eyebrow">Accounting · Finance · Tax filings</p>
+          <h1 class="display">Build your business on <em>financial ground</em> you can trust.</h1>
+          <p class="hero-lede">We build and rebuild accounting and finance processes for established and growing businesses across all industries. From Financial Foundation Build to fractional controller support and business and personal tax filings, our work gives owners a clearer view of the numbers.</p>
           <div class="hero-actions">
             <a class="button button-light" href="#contact">Request a discovery call
               <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </a>
             <a class="button" style="border-color:rgba(255,255,255,.32);color:#fff" href="#engagements">Explore engagements</a>
           </div>
-          <p class="hero-note">Owner-led · Growth-stage · Established organizations · Services in English and Spanish</p>
+          <p class="hero-note">All industries · Construction specialization · English and Spanish</p>
         </div>
 
         <div class="blueprint reveal" aria-label="Abstract blueprint illustrating connected financial systems">
@@ -826,7 +905,7 @@
         <div class="position-list">
           <article class="position-item reveal">
             <span class="position-number">01 /</span>
-            <div><h3>We transform finance functions.</h3><p>Accounting architecture, job-cost controls, banking workflows, payroll structure, compliance documentation, and executive reporting—designed, repaired, or integrated as one operating system.</p></div>
+            <div><h3>We transform finance functions.</h3><p>Chart of accounts, accounting systems, banking and expense workflows, receivables and payables, monthly close, and reporting—built or rebuilt around how your business operates.</p></div>
           </article>
           <article class="position-item reveal">
             <span class="position-number">02 /</span>
@@ -834,11 +913,11 @@
           </article>
           <article class="position-item reveal">
             <span class="position-number">03 /</span>
-            <div><h3>We stay construction-specific.</h3><p>Draw management, certified payroll, subcontractor compliance, cost-to-complete analysis, project profitability, investor-side development oversight, banking readiness, and the regulatory realities behind the work.</p></div>
+            <div><h3>Construction is our specialization.</h3><p>Draw management, certified payroll, subcontractor compliance, cost-to-complete analysis, project profitability, investor-side development oversight, banking readiness, and the regulatory realities behind the work.</p></div>
           </article>
           <article class="position-item reveal">
             <span class="position-number">04 /</span>
-            <div><h3>We step in at the level required.</h3><p>Defined transformation projects, outsourced or fractional finance leadership, transaction support, and selective ongoing oversight—without forcing every company into the same model.</p></div>
+            <div><h3>We step in at the level required.</h3><p>A defined setup or rebuild project, ongoing fractional controller support, business and personal tax filings, or senior advisory—each with its own agreed scope.</p></div>
           </article>
         </div>
       </div>
@@ -852,7 +931,7 @@
         <div class="outcome-grid">
           <article class="outcome-card reveal">
             <div class="outcome-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M4 20V10m5 10V4m6 16v-7m5 7V7" stroke="currentColor" stroke-width="1.5"/></svg></div>
-            <h3>Reliable reporting</h3><p>Consistent financial and project-level visibility designed around how a construction company is actually managed.</p>
+            <h3>Reliable reporting</h3><p>A repeatable monthly close and financial reports built around your business, with project-level reporting where needed.</p>
           </article>
           <article class="outcome-card reveal">
             <div class="outcome-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3l8 4v5c0 5-3.4 8-8 9-4.6-1-8-4-8-9V7l8-4z" stroke="currentColor" stroke-width="1.5"/><path d="M9 12l2 2 4-5" stroke="currentColor" stroke-width="1.5"/></svg></div>
@@ -864,7 +943,7 @@
           </article>
           <article class="outcome-card reveal">
             <div class="outcome-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M4 18l5-5 3 3 7-9" stroke="currentColor" stroke-width="1.5"/><path d="M15 7h4v4" stroke="currentColor" stroke-width="1.5"/></svg></div>
-            <h3>Job-level clarity</h3><p>Cost tracking and profitability views that connect field performance to financial outcomes before surprises become losses.</p>
+            <h3>Profitability clarity</h3><p>Cost tracking and profitability views by service, department, or project. Construction businesses can add job-cost and field-to-finance workflows.</p>
           </article>
           <article class="outcome-card reveal">
             <div class="outcome-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M4 6h16v12H4zM8 10h8m-8 4h5" stroke="currentColor" stroke-width="1.5"/></svg></div>
@@ -897,66 +976,81 @@
     <section class="engagements section-pad" id="engagements">
       <div class="shell">
         <div class="engagement-head">
-          <div><p class="eyebrow">Engagement model</p><h2 class="display section-title">The right level of leadership for the work ahead.</h2></div>
-          <p class="section-intro">Four entry points—not a maturity ladder—from enterprise finance transformation and independent diagnosis to senior oversight and foundational setup.</p>
+          <div><p class="eyebrow">Engagement model</p><h2 class="display section-title">Build the foundation.<br />Choose the support you need.</h2></div>
+          <p class="section-intro">A defined setup or rebuild project, ongoing financial leadership, and tax filings are separate ways to work with us.</p>
         </div>
         <div class="engagement-list">
           <article class="engagement featured reveal">
             <div class="engagement-index">01</div>
-            <div><h3><span>Transformation</span>PAC BUILD™</h3><p>Complete financial infrastructure design, repair, post-acquisition integration, and implementation—followed by documentation and knowledge transfer.</p></div>
-            <div class="engagement-fit"><strong>Best fit</strong>Growing or established companies facing scale, fragmented systems, acquisition integration, or control gaps</div>
-            <div class="engagement-price"><strong>$10K–$25K</strong><small>Scoped per engagement</small></div>
+            <div><h3><span>Setup &amp; rebuild project</span>Financial Foundation Build</h3><p>Build finance processes from scratch or rebuild a fragmented function. We design and implement the agreed system, document the workflows, and hand them over to your team.</p></div>
+            <div class="engagement-fit"><strong>Best fit</strong>Established and growing businesses across industries that need a usable accounting and finance foundation</div>
+            <div class="engagement-price"><strong>Custom fixed fee</strong><small>After a scoping diagnostic</small></div>
           </article>
           <article class="engagement reveal">
             <div class="engagement-index">02</div>
-            <div><h3><span>Diagnostic</span>PAC Financial Audit™</h3><p>A standalone financial and operational review with a written report on strengths, gaps, risks, and priorities.</p></div>
-            <div class="engagement-fit"><strong>Best fit</strong>Ownership or leadership teams seeking independent clarity before a transformation, financing event, or major decision</div>
-            <div class="engagement-price"><strong>$2,500</strong><small>10–15 business days</small></div>
+            <div><h3><span>Scope first</span>Financial &amp; Process Diagnostic</h3><p>Review the books, systems, workflows, controls, and reporting. Define the priorities, record condition, dependencies, and recommended project scope.</p></div>
+            <div class="engagement-fit"><strong>Best fit</strong>Owners who need a clear plan before committing to a setup, rebuild, or larger transformation</div>
+            <div class="engagement-price"><strong>Scoped fee</strong><small>Confirmed before work begins</small></div>
           </article>
           <article class="engagement reveal">
             <div class="engagement-index">03</div>
-            <div><h3><span>Executive advisory</span>PAC Advisory Circle™</h3><p>Quarterly audits, strategic reviews, compliance oversight, reporting review, and a senior outside financial voice when decisions require perspective.</p></div>
-            <div class="engagement-fit"><strong>Best fit</strong>Established companies needing periodic executive oversight without a full-time financial leader</div>
-            <div class="engagement-price"><strong>$1.5K–$3.5K</strong><small>Per quarter · selective availability</small></div>
+            <div><h3><span>Ongoing financial leadership</span>Fractional Controller &amp; Advisory</h3><p>Monthly close and reporting oversight, cash-flow review, internal controls, and team leadership. Periodic senior advisory is available under its own scope.</p></div>
+            <div class="engagement-fit"><strong>Best fit</strong>Businesses that need recurring financial leadership alongside their existing team</div>
+            <div class="engagement-price"><strong>Separate retainer</strong><small>Recurring scope agreed in advance</small></div>
           </article>
           <article class="engagement reveal">
             <div class="engagement-index">04</div>
-            <div><h3><span>Foundation</span>PAC Foundation™</h3><p>Entity formation, registrations, and a clear first financial structure for the construction entrepreneur starting right.</p></div>
-            <div class="engagement-fit"><strong>Best fit</strong>New or informal construction businesses</div>
-            <div class="engagement-price"><strong>$500–$1,500</strong><small>Fixed scope · EN/ES</small></div>
+            <div><h3><span>Business &amp; personal</span>Tax Filings</h3><p>Business tax filings and personal tax filings are available as distinct services. We confirm the returns, periods, jurisdictions, records, and review steps before work begins.</p></div>
+            <div class="engagement-fit"><strong>Best fit</strong>Business owners and individuals seeking preparation and filing support</div>
+            <div class="engagement-price"><strong>Separately scoped</strong><small>Fee based on filing requirements</small></div>
           </article>
         </div>
-        <p class="pricing-note">Final scope and pricing are confirmed after discovery. No engagement begins until deliverables, responsibilities, timing, and fees are documented.</p>
+        <div class="foundation-scope reveal" id="financial-foundation-build">
+          <div class="foundation-head"><p class="eyebrow">Financial Foundation Build · Recommended scope</p><h3>A finance function your team can run.</h3><p>For a first-time setup or a rebuild, the diagnostic turns this recommended scope into a project with clear deliverables.</p></div>
+          <div class="foundation-grid">
+            <article><h4>Accounting architecture</h4><p>Chart of accounts, accounting system setup or reconfiguration, account mapping, and agreed opening-balance validation.</p></article>
+            <article><h4>Banking &amp; expense workflows</h4><p>Business banking structure, reconciliations, expense capture, documentation, and payment approval steps.</p></article>
+            <article><h4>Receivables &amp; payables</h4><p>Customer invoicing, collections tracking, vendor records, bill processing, and approved payment workflows.</p></article>
+            <article><h4>Monthly close &amp; reporting</h4><p>A close checklist, assigned owners, reconciliation and review steps, and a practical management reporting package.</p></article>
+            <article><h4>Controls &amp; compliance calendar</h4><p>Access roles, approval limits, supporting records, review checkpoints, and a calendar of agreed obligations and responsible owners.</p></article>
+            <article><h4>Documentation &amp; team handoff</h4><p>Process guides, team walkthroughs, a responsibility map, and client review of the completed deliverables.</p></article>
+          </div>
+          <p class="foundation-boundary"><strong>Scope stays clear.</strong> Historical cleanup, acquisition integration, and construction-specific workflows are included only when expressly agreed. Ongoing bookkeeping, fractional controller support, and business or personal tax filings are separate services.</p>
+          <p class="foundation-boundary"><strong>Client decisions remain with the client.</strong> You provide accurate records and authorized access, approve the system design and deliverables, and retain banking, payment, and filing approvals. An optional transition retainer can support the team after handoff.</p>
+          <a class="button button-primary" href="#contact">Discuss your foundation build <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+        <p class="pricing-note">A scoping diagnostic comes first; any diagnostic fee is agreed in advance. The project proposal sets a custom fixed fee, deliverables, milestones, exclusions, and responsibilities. Changes to scope require approval. Timing depends on scope, access, and record condition.</p>
       </div>
     </section>
 
     <section class="method section-pad" id="method">
       <div class="shell method-layout">
         <div class="method-copy reveal">
-          <p class="eyebrow">Proprietary framework</p>
-          <h2 class="display section-title">The PAC BUILD™ Methodology.</h2>
-          <p class="section-intro">Five deliberate phases move the company from uncertainty to a documented, operating finance function the team can own.</p>
-          <div class="method-seal" aria-label="PAC BUILD framework seal"></div>
+          <p class="eyebrow">Delivery framework</p>
+          <h2 class="display section-title">The Financial Foundation BUILD Method.</h2>
+          <p class="section-intro">Five phases guide Financial Foundation Build from a scoping diagnostic to an operating finance function and documented team handoff.</p>
+          <div class="method-seal" aria-label="Financial Foundation BUILD framework seal"></div>
         </div>
         <div class="method-steps">
-          <article class="method-step reveal"><div class="method-letter">B</div><div><small>Phase 01 · Baseline</small><h3>Assess the current state.</h3><p>Map accounts, processes, roles, systems, and obligations. Document what exists, where it breaks, and what creates exposure.</p></div></article>
-          <article class="method-step reveal"><div class="method-letter">U</div><div><small>Phase 02 · Unify</small><h3>Design one connected system.</h3><p>Architect accounting, cost tracking, banking, expense management, controls, and reporting to work together—not as isolated tools.</p></div></article>
-          <article class="method-step reveal"><div class="method-letter">I</div><div><small>Phase 03 · Implement</small><h3>Build and activate the workflows.</h3><p>Clean the books, structure payroll, organize compliance, configure workflows, and test the system against real operating conditions.</p></div></article>
-          <article class="method-step reveal"><div class="method-letter">L</div><div><small>Phase 04 · Lead</small><h3>Transfer the operating knowledge.</h3><p>Walk the responsible team through every process, decision point, report, and control until the work can continue without outside dependence.</p></div></article>
-          <article class="method-step reveal"><div class="method-letter">D</div><div><small>Phase 05 · Drive</small><h3>Hand over a system the client owns.</h3><p>Complete documentation, establish review rhythms, and transfer the keys. Independence is the measure of a successful engagement.</p></div></article>
+          <article class="method-step reveal"><div class="method-letter">B</div><div><small>Phase 01 · Baseline</small><h3>Assess the current state.</h3><p>Start with a scoping diagnostic. Review accounts, systems, records, roles, and obligations; agree the deliverables, dependencies, client approvals, and fixed project fee.</p></div></article>
+          <article class="method-step reveal"><div class="method-letter">U</div><div><small>Phase 02 · Unify</small><h3>Design one connected system.</h3><p>Design the chart of accounts, accounting system, banking and expense workflows, AR/AP, close checklist, reporting, and practical approval controls.</p></div></article>
+          <article class="method-step reveal"><div class="method-letter">I</div><div><small>Phase 03 · Implement</small><h3>Build and activate the workflows.</h3><p>Configure the agreed system and workflows, validate opening balances within scope, test transaction paths, and run the agreed close and reporting cycle.</p></div></article>
+          <article class="method-step reveal"><div class="method-letter">L</div><div><small>Phase 04 · Lead</small><h3>Transfer the operating knowledge.</h3><p>Document the procedures and walk the responsible team through each workflow, report, approval point, and compliance-calendar responsibility.</p></div></article>
+          <article class="method-step reveal"><div class="method-letter">D</div><div><small>Phase 05 · Drive</small><h3>Hand over a system the client owns.</h3><p>Review deliverables with the client, confirm process owners, and hand over the system. An optional transition retainer or ongoing controller engagement is scoped separately.</p></div></article>
         </div>
       </div>
     </section>
 
     <section class="verticals section-pad" id="verticals">
       <div class="shell">
-        <p class="eyebrow">Industry depth</p>
-        <h2 class="display section-title">Construction—exclusively.</h2>
-        <p class="section-intro">Finance advice is more useful when it understands the work behind the numbers—across trades, project types, teams, and operating models.</p>
+        <p class="eyebrow">All industries · Construction specialization</p>
+        <h2 class="display section-title">Broad business support.<br />Construction depth.</h2>
+        <p class="section-intro">Our accounting and finance services support established and growing businesses in every industry. Construction is a focused specialization, with added depth across trades, project types, and investor-side development.</p>
         <div class="vertical-grid">
-          <article class="vertical-card reveal"><span class="v-num">01 / GC</span><h3>General Construction</h3><p>Residential, multifamily, and commercial contractors requiring integrated job-cost tracking, draw management, compliance documentation, and executive reporting.</p></article>
-          <article class="vertical-card reveal"><span class="v-num">02 / LUX</span><h3>Luxury Spec Home Development</h3><p><strong>Investor-Side Development Advisor / Owner’s Representative</strong><br />Serving as the connection between investor and builder on multimillion-dollar residential projects—monitoring budgets, draws, cost-to-complete, changes, documentation, and progress so the investor maintains an informed financial and operational view.</p><a class="vertical-cta" href="#investor-inquiry">Discuss an investor project <span aria-hidden="true">→</span></a></article>
-          <article class="vertical-card reveal"><span class="v-num">03 / MULTI-TRADE</span><h3>Construction Multi-Trade Experience</h3><p>Broad experience across construction trades and operating models, including labor-intensive and multi-state environments. The financial architecture adapts to each company’s contracts, workforce, cost structure, compliance requirements, and project-delivery model.</p></article>
+          <article class="vertical-card reveal"><span class="v-num">01 / ALL INDUSTRIES</span><h3>Established &amp; Growing Businesses</h3><p>Accounting and finance-process setup or rebuilds for businesses across industries. Build a chart of accounts, banking and expense routines, AR/AP, monthly close, reporting, and a documented team handoff.</p><a class="vertical-cta" href="#financial-foundation-build">Explore Financial Foundation Build <span aria-hidden="true">→</span></a></article>
+          <article class="vertical-card reveal"><span class="v-num">02 / GC</span><h3>General Construction</h3><p>Residential, multifamily, and commercial contractors requiring integrated job-cost tracking, draw management, compliance documentation, and executive reporting.</p></article>
+          <article class="vertical-card reveal"><span class="v-num">03 / LUX</span><h3>Luxury Spec Home Development</h3><p><strong>Investor-Side Development Advisor / Owner’s Representative</strong><br />Serving as the connection between investor and builder on multimillion-dollar residential projects—monitoring budgets, draws, cost-to-complete, changes, documentation, and progress so the investor maintains an informed financial and operational view.</p><a class="vertical-cta" href="#investor-inquiry">Discuss an investor project <span aria-hidden="true">→</span></a></article>
+          <article class="vertical-card reveal"><span class="v-num">04 / MULTI-TRADE</span><h3>Construction Multi-Trade Experience</h3><p>Broad experience across construction trades and operating models, including labor-intensive and multi-state environments. The financial architecture adapts to each company’s contracts, workforce, cost structure, compliance requirements, and project-delivery model.</p></article>
         </div>
         <article class="luxury-case reveal" aria-label="Representative luxury project engagement">
           <div class="luxury-case-lead">
@@ -982,7 +1076,7 @@
       <div class="shell">
         <div class="case-head">
           <div class="reveal" data-reveal="left"><p class="eyebrow">Representative engagements</p><h2 class="display section-title">Common challenges. Structured solutions.</h2></div>
-          <p class="section-intro reveal" data-reveal="right">These examples reflect recurring challenges Pacheco &amp; Advisory Co. is equipped to address. They illustrate the approach—not a promise of identical results for every business.</p>
+          <p class="section-intro reveal" data-reveal="right">These examples reflect recurring challenges Pacheco Advisory Group is equipped to address. They illustrate the approach—not a promise of identical results for every business.</p>
         </div>
         <div class="case-grid">
           <!-- CASE STUDY 01: Representative compliance and internal-controls engagement. -->
@@ -993,7 +1087,7 @@
             <div class="case-facts">
               <div class="case-fact"><strong>Scope</strong><span>Labor compliance, payroll processes, documentation, and internal controls</span></div>
               <div class="case-fact"><strong>Work</strong><span>Map connected obligations, rebuild approval and recordkeeping processes, train the team, and flag decisions requiring CPA or construction-counsel review</span></div>
-              <div class="case-fact"><strong>Timing</strong><span>Initial process rebuild often begins within the first two weeks, subject to scope and record condition</span></div>
+              <div class="case-fact"><strong>Timing</strong><span>Sequence agreed after diagnosis, based on scope, access, and record condition</span></div>
             </div>
             <div class="case-result"><strong>Controls designed to protect the business and keep work moving.</strong><small>Practical procedures that support compliance while respecting operational reality.</small></div>
           </article>
@@ -1005,7 +1099,7 @@
             <div class="case-facts">
               <div class="case-fact"><strong>Scope</strong><span>Banking architecture, expense controls, accounting integration, and financing readiness</span></div>
               <div class="case-fact"><strong>Work</strong><span>Recommend the account structure, evaluate proven platforms, connect approvals and expense data, and guide appropriate banking relationships</span></div>
-              <div class="case-fact"><strong>Timing</strong><span>Core recommendations and implementation roadmap typically developed in one to two weeks</span></div>
+              <div class="case-fact"><strong>Timing</strong><span>Recommendations and rollout milestones agreed after the scoping diagnostic</span></div>
             </div>
             <div class="case-result"><strong>Clearer cash visibility with a structure built for control and growth.</strong><small>A coordinated banking, expense, and accounting environment—not another disconnected tool.</small></div>
           </article>
@@ -1026,14 +1120,14 @@
 
         <div class="first-30">
           <div class="first-30-head">
-            <div class="reveal" data-reveal="left"><p class="eyebrow">Representative first 30 days</p><h3>From scattered information to a working control rhythm.</h3></div>
-            <p class="reveal" data-reveal="right">The first month is sequenced to make the business visible, establish payment and documentation gates, connect costs to projects, and give ownership a repeatable decision cadence.</p>
+            <div class="reveal" data-reveal="left"><p class="eyebrow">Representative construction rollout</p><h3>From scattered information to a working control rhythm.</h3></div>
+            <p class="reveal" data-reveal="right">A construction engagement can sequence visibility, payment and documentation gates, project costs, and ownership review. The delivery plan sets milestones around the agreed scope and available records.</p>
           </div>
           <div class="timeline-grid">
-            <article class="timeline-step reveal"><small>Week 01</small><h4>Visibility</h4><p>Establish one view of cash, urgent payments, receivables, active projects, contractors, and available documents.</p></article>
-            <article class="timeline-step reveal"><small>Week 02</small><h4>Control</h4><p>Build contractor records, documentation requirements, approved rates, project assignments, and payment gates.</p></article>
-            <article class="timeline-step reveal"><small>Week 03</small><h4>Cost</h4><p>Assign job numbers and connect labor, bills, payments, commitments, progress, and billing status to each active project.</p></article>
-            <article class="timeline-step reveal"><small>Week 04</small><h4>Cadence</h4><p>Organize the bank and credit file, launch the management dashboard, and establish a recurring decision rhythm.</p></article>
+            <article class="timeline-step reveal"><small>Milestone 01</small><h4>Visibility</h4><p>Establish one view of cash, urgent payments, receivables, active projects, contractors, and available documents.</p></article>
+            <article class="timeline-step reveal"><small>Milestone 02</small><h4>Control</h4><p>Build contractor records, documentation requirements, approved rates, project assignments, and payment gates.</p></article>
+            <article class="timeline-step reveal"><small>Milestone 03</small><h4>Cost</h4><p>Assign job numbers and connect labor, bills, payments, commitments, progress, and billing status to each active project.</p></article>
+            <article class="timeline-step reveal"><small>Milestone 04</small><h4>Cadence</h4><p>Organize the bank and credit file, launch the management dashboard, and establish a recurring decision rhythm.</p></article>
           </div>
           <p class="timeline-note">Representative sequence only. Timing adapts to engagement scope, system access, and the condition of existing records.</p>
         </div>
@@ -1044,7 +1138,7 @@
       <div class="shell founder-layout">
         <figure class="founder-card reveal">
           <div class="founder-portrait" aria-label="Professional headshot area">
-            <img id="founderHeadshot" alt="Yudibeth Pacheco, Financial Controller and Founder of Pacheco &amp; Advisory Co." hidden />
+            <img id="founderHeadshot" alt="Yudibeth Pacheco, Financial Controller and Founder of Pacheco Advisory Group" hidden />
             <div class="founder-photo-placeholder" id="founderPhotoPlaceholder" aria-hidden="true"><span>Professional portrait</span><strong>YP</strong><small>Headshot upload ready</small></div>
           </div>
           <figcaption class="founder-caption">
@@ -1055,11 +1149,11 @@
         <div class="founder-copy reveal">
           <p class="eyebrow">Founder &amp; Principal</p>
           <h2 class="display">Yudibeth Pacheco</h2>
-          <p class="role">Construction finance leader · Investor-side development advisor · Bilingual EN/ES</p>
-          <p>Yudibeth’s career has been built inside construction companies—not around them. Across more than eight years of progressive executive leadership, she has served as principal financial officer, built accounting functions from zero, led M&amp;A financial integrations, and carried simultaneous CFO and operations responsibility.</p>
+          <p class="role">Accounting &amp; finance leader · Construction specialization · Bilingual EN/ES</p>
+          <p>Yudibeth brings more than eight years of progressive executive leadership inside construction businesses. She has built accounting functions from zero, led M&amp;A financial integrations, and carried simultaneous CFO and operations responsibility. Through Pacheco Advisory Group, she applies that operating approach to accounting and finance processes for businesses across industries.</p>
           <p>Her acquisition experience includes the financial setup and integration of six acquired companies: supporting due diligence, cleaning historical books, reconciling accounts, standardizing close, addressing compliance gaps, and managing intercompany activity across a multi-entity portfolio. She has also built an internal accounting department that reduced outsourced accounting costs by an estimated 30–40%.</p>
           <p>Her experience spans general contracting, luxury residential development, multifamily work, and broad construction multi-trade operations. On multimillion-dollar luxury projects, she also serves in an investor-side owner’s representative capacity—connecting the investor and builder, monitoring financial and project information, following progress closely, documenting decisions, and helping the investor identify variances and questions that require action.</p>
-          <p>Her regulatory experience covers the government and compliance environment construction businesses face across payroll tax, worker classification, 1099 reporting, Texas workforce requirements, franchise tax, certified payroll, sales tax, and subcontractor documentation.</p>
+          <p>Her work includes business and personal tax filings as separate services, plus practical compliance calendars and organized financial records. Her construction experience spans payroll tax, worker classification, 1099 reporting, Texas workforce requirements, franchise tax, certified payroll, sales tax, and subcontractor documentation.</p>
           <div class="credentials" aria-label="Professional background">
             <div class="credential">CCIFP Candidate</div>
             <div class="credential">BBA · University of North Texas</div>
@@ -1076,13 +1170,15 @@
       <div class="shell faq-layout">
         <div class="faq-intro reveal"><p class="eyebrow">Before we speak</p><h2 class="display section-title">Clear expectations from the start.</h2><p class="section-intro">A focused engagement begins with fit, scope, and an honest view of the work.</p></div>
         <div class="faq-list">
-          <details class="reveal"><summary>Do you work with established construction companies?</summary><p>Yes. Established companies often engage Pacheco &amp; Advisory Co. when growth has exposed control gaps, reporting is no longer decision-ready, multiple entities or systems need integration, the finance team needs stronger leadership, or ownership is preparing for financing, acquisition, or another major transition.</p></details>
-          <details class="reveal"><summary>Can you support an acquisition or post-acquisition integration?</summary><p>Yes. Support can include financial due diligence assistance, historical-book cleanup, opening-balance validation, account and close standardization, compliance review, multi-entity and intercompany design, reporting alignment, controls, and team transition. Legal, tax, valuation, and assurance matters remain with the client’s appropriately licensed advisors.</p></details>
+          <details class="reveal"><summary>Do you work with businesses outside construction?</summary><p>Yes. Pacheco Advisory Group serves established and growing businesses across all industries. Accounting setup, finance-process rebuilds, close and reporting, fractional controller support, and tax filings are available beyond construction. Construction remains our specialization, including general contracting, multi-trade operations, and investor-side luxury development oversight.</p></details>
+          <details class="reveal"><summary>Can you support an acquisition or post-acquisition integration?</summary><p>Yes. Support can include financial due diligence assistance, historical-book cleanup, opening-balance validation, close standardization, intercompany processes, reporting alignment, controls, and team transition. This work is scoped separately or expressly added to a build project. Legal, valuation, assurance, and other specialist matters remain with the client’s appropriate advisors.</p></details>
           <details class="reveal"><summary>Do you represent investors on luxury construction projects?</summary><p>Yes. Support can be structured as investor-side owner’s representation and development oversight. The work may include acting as the communication link between investor and builder, monitoring budgets, draws, cost-to-complete, documentation, changes, milestones, and project reporting, and helping the investor surface questions or variances requiring action. This advisory role does not replace the architect, engineer, general contractor, attorney, broker, or other licensed project professionals.</p></details>
-          <details class="reveal"><summary>Can you provide outsourced or fractional financial leadership?</summary><p>Yes. Support can be structured as a defined transformation engagement, interim or fractional Controller/CFO-level leadership, or selective senior advisory. The scope can strengthen an existing department, lead a transition, build executive reporting, or guide major decisions without requiring the company to add a full-time executive immediately.</p></details>
-          <details class="reveal"><summary>Is this bookkeeping or an outsourced accounting department?</summary><p>The primary work is higher-level financial infrastructure, controls, reporting, compliance, integration, and decision support. We can lead or strengthen an outsourced finance function when scoped appropriately, but routine transaction processing is not the defining value of the engagement.</p></details>
+          <details class="reveal"><summary>Can you provide ongoing fractional controller support?</summary><p>Yes. An ongoing engagement can support monthly close, financial reporting, cash-flow review, internal controls, and the existing accounting team. Fractional controller and senior financial leadership services have a separate recurring scope and fee. They are not automatically included in Financial Foundation Build.</p></details>
+          <details class="reveal"><summary>Does Financial Foundation Build include ongoing bookkeeping?</summary><p>The project builds or rebuilds the accounting and finance processes your team will use. The proposal states any transaction processing, cleanup, and close-cycle work included during implementation. Recurring bookkeeping, fractional controller services, and tax filings require separate scopes.</p></details>
           <details class="reveal"><summary>Do we need clean books before starting?</summary><p>No. The baseline assessment is designed to identify what is reliable, what needs correction, and what must be rebuilt. The condition of the records affects scope, but it does not prevent a productive first conversation.</p></details>
-          <details class="reveal"><summary>Which engagement should I choose?</summary><p>Established companies can begin with PAC BUILD™ when the transformation need is clear, or with the PAC Financial Audit™ when leadership wants an independent diagnosis first. The PAC Advisory Circle™ provides selective senior oversight for qualified companies. PAC Foundation™ serves entrepreneurs establishing the business correctly from the start.</p></details>
+          <details class="reveal"><summary>What does Financial Foundation Build cover?</summary><p>It is a defined project for businesses building finance processes from scratch or rebuilding an existing function. Scope may include the chart of accounts, accounting system, banking and expense workflows, AR/AP, monthly close and reporting, practical internal controls, a compliance calendar, and team handoff. A scoping diagnostic establishes the deliverables before we quote a custom fixed project fee.</p></details>
+          <details class="reveal"><summary>Do you prepare business and personal tax filings?</summary><p>Yes. We provide business tax filings and personal tax filings as separate engagements. We confirm the applicable returns, periods, jurisdictions, required records, and fee before starting. You review the prepared information and approve filings; sensitive documents are exchanged through an agreed secure process.</p></details>
+          <details class="reveal"><summary>How are project fees and responsibilities agreed?</summary><p>The scoping diagnostic defines the build project before a custom fixed fee is quoted. The proposal identifies deliverables, milestones, exclusions, access needs, and client approvals. You supply accurate records, authorize access, approve the design, and review completed work. An optional transition retainer supports handoff; ongoing services remain separately scoped.</p></details>
           <details class="reveal"><summary>Can you work with our existing bookkeeper or internal team?</summary><p>Yes. Engagements are designed to clarify roles and strengthen the people who will operate the system. Existing team members can be trained into documented workflows rather than displaced by an indefinite outside dependency.</p></details>
           <details class="reveal"><summary>Are services available in Spanish?</summary><p>Yes. Discovery, implementation, documentation discussions, and team training are available in English and Spanish. Todos los servicios están disponibles en inglés y en español.</p></details>
         </div>
@@ -1095,12 +1191,13 @@
           <div class="contact-copy reveal" data-reveal="left">
             <p class="eyebrow">Book a discovery call</p>
             <h2 class="display">Choose a time that works.</h2>
-            <p>Schedule directly through Calendly. The first conversation assesses whether the company needs an independent audit, finance-function transformation, outsourced leadership, or selective executive advisory.</p>
+            <p>Schedule directly through Calendly to discuss a finance setup or rebuild, ongoing accounting leadership, business or personal tax filings, or a construction investor project. We will identify the appropriate scope and next step.</p>
             <dl class="contact-meta">
               <div><dt>Format</dt><dd>Confidential discovery conversation</dd></div>
-              <div><dt>Location</dt><dd>Dallas–Fort Worth, Texas</dd></div>
+              <div><dt>Office</dt><dd>4925 Davis Blvd, Suite 223<br />North Richland Hills, TX 76180</dd></div>
+              <div><dt>Phone</dt><dd><a href="tel:+14696237844">469-623-7844</a></dd></div>
               <div><dt>Languages</dt><dd>English &amp; Spanish</dd></div>
-              <div><dt>Email</dt><dd><a href="mailto:yudi@pachecoadvisory.com">yudi@pachecoadvisory.com</a></dd></div>
+              <div><dt>Email</dt><dd><a href="mailto:yudibeth@pachecoadvisory.com">yudibeth@pachecoadvisory.com</a></dd></div>
             </dl>
             <a class="button button-light" href="#investor-inquiry">Real estate investor inquiry <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
           </div>
@@ -1154,17 +1251,18 @@
         <details class="email-alternative reveal">
           <summary>Prefer email? Send a written inquiry</summary>
           <form class="inquiry-form" id="inquiryForm">
-            <div class="form-head"><strong>Tell us about the company</strong><span>Complete this brief form to open a prepared email inquiry.</span></div>
+            <div class="form-head"><strong>Tell us what you need</strong><span>For business services or personal tax filings, this form opens an email draft for your review.</span></div>
+            <p class="investor-callout">Do not include Social Security numbers, tax identifiers, bank credentials, or financial documents here. We will arrange a secure exchange after confirming the service and scope.</p>
             <div class="field-grid">
               <div class="field"><label for="name">First &amp; last name *</label><input id="name" name="name" type="text" autocomplete="name" required /></div>
-              <div class="field"><label for="company">Company name</label><input id="company" name="company" type="text" autocomplete="organization" /></div>
+              <div class="field"><label for="company">Company name (if applicable)</label><input id="company" name="company" type="text" autocomplete="organization" /></div>
             </div>
             <div class="field-grid">
               <div class="field"><label for="email">Email address *</label><input id="email" name="email" type="email" autocomplete="email" required /></div>
-              <div class="field"><label for="engagement">Engagement of interest</label><select id="engagement" name="engagement"><option value="Not sure yet">Not sure yet</option><option>PAC Foundation™</option><option>PAC Financial Audit™</option><option>PAC BUILD™</option><option>PAC Advisory Circle™</option><option>Investor-Side Owner’s Representation</option></select></div>
+              <div class="field"><label for="engagement">Engagement of interest</label><select id="engagement" name="engagement"><option value="Not sure yet">Not sure yet</option><option>Financial Foundation Build</option><option>Financial &amp; Process Diagnostic</option><option>Accounting &amp; Finance Support</option><option>Fractional Controller &amp; Advisory</option><option>Business Tax Filings</option><option>Personal Tax Filings</option><option>Investor-Side Owner’s Representation</option></select></div>
             </div>
             <div class="field"><label for="language">Preferred language</label><select id="language" name="language"><option>English</option><option>Español</option></select></div>
-            <div class="field"><label for="message">What is happening in the business?</label><textarea id="message" name="message" placeholder="Briefly describe your company, current systems, and the financial or operational problem you want to solve."></textarea></div>
+            <div class="field"><label for="message">What would you like help with?</label><textarea id="message" name="message" placeholder="Briefly describe your business, finance processes, or tax-filing need. Please leave out sensitive financial and identity information."></textarea></div>
             <div class="form-actions">
               <button class="button button-primary" type="submit">Open email draft <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
               <p class="form-note">This opens your email app with the inquiry prepared. You review it before sending.</p>
@@ -1178,10 +1276,10 @@
 
   <footer>
     <div class="shell footer-main">
-      <div><div class="footer-brand">Pacheco <span>&amp;</span> Advisory Co.</div><p>Financial infrastructure for construction companies—and the knowledge to run it.</p></div>
-      <nav class="footer-links" aria-label="Footer navigation"><a href="#difference">Difference</a><a href="#engagements">Engagements</a><a href="#method">Method</a><a href="#case-studies">Case Studies</a><a href="#founder">Founder</a><a href="mailto:yudi@pachecoadvisory.com">Email</a></nav>
+      <div><div class="footer-brand">Pacheco <span>Advisory Group</span></div><p>Accounting, finance, and tax filings across industries. Construction is our specialization.</p></div>
+      <nav class="footer-links" aria-label="Footer navigation"><a href="#difference">Difference</a><a href="#engagements">Engagements</a><a href="#method">Method</a><a href="#case-studies">Case Studies</a><a href="#founder">Founder</a><a href="mailto:yudibeth@pachecoadvisory.com">Email</a></nav>
     </div>
-    <div class="shell footer-bottom"><span>© <span id="year">2026</span> Pacheco &amp; Advisory Co. All rights reserved.</span><span>Dallas–Fort Worth · Bilingual EN/ES</span></div>
+    <div class="shell footer-bottom"><span>© <span id="year">2026</span> Pacheco Advisory Group All rights reserved.</span><span>Dallas–Fort Worth · Bilingual EN/ES</span></div>
   </footer>
 
   <script>
@@ -1312,7 +1410,7 @@
       event.preventDefault();
       if (!form.reportValidity()) return;
       const data = new FormData(form);
-      const subject = `Discovery Call Inquiry — ${data.get('company') || data.get('name')}`;
+      const subject = `Pacheco Advisory Group Inquiry — ${data.get('engagement')} — ${data.get('company') || data.get('name')}`;
       const body = [
         `Name: ${data.get('name')}`,
         `Company: ${data.get('company') || 'Not provided'}`,
@@ -1320,11 +1418,11 @@
         `Engagement: ${data.get('engagement')}`,
         `Preferred language: ${data.get('language')}`,
         '',
-        'Company and current need:',
+        'Business or personal tax-filing need:',
         data.get('message') || 'Not provided'
       ].join('\n');
       formStatus.textContent = 'Your email application is opening with the inquiry prepared.';
-      window.location.href = `mailto:yudi@pachecoadvisory.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      window.location.href = `mailto:yudibeth@pachecoadvisory.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     });
 
     const investorForm = document.getElementById('investorInquiryForm');
@@ -1349,7 +1447,7 @@
         data.get('investorNeed') || 'Not provided'
       ].join('\n');
       investorFormStatus.textContent = 'Your investor inquiry is opening in your email app for review.';
-      window.location.href = `mailto:yudi@pachecoadvisory.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      window.location.href = `mailto:yudibeth@pachecoadvisory.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     });
   </script>
 </body>
