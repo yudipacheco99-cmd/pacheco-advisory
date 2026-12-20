@@ -11,6 +11,8 @@
   <meta property="og:site_name" content="Pacheco Advisory Group" />
   <meta property="og:image" content="https://pachecoadvisory.com/apple-touch-icon.png" />
   <meta property="og:image:alt" content="Pacheco Advisory Group PA monogram" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_US" />
   <meta property="og:type" content="website" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Pacheco Advisory Group | Accounting, Finance &amp; Tax" />
@@ -18,6 +20,9 @@
   <meta name="twitter:image" content="https://pachecoadvisory.com/apple-touch-icon.png" />
   <meta property="og:url" content="https://pachecoadvisory.com/" />
   <link rel="canonical" href="https://pachecoadvisory.com/" />
+  <link rel="alternate" hreflang="en" href="https://pachecoadvisory.com/" />
+  <link rel="alternate" hreflang="es" href="https://pachecoadvisory.com/es.html" />
+  <link rel="alternate" hreflang="x-default" href="https://pachecoadvisory.com/" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -743,6 +748,35 @@
       .footer-main { padding: 45px 0; }
       .footer-links { justify-content: flex-start; }
     }
+
+    /* PAG bilingual navigation: visible even when the mobile menu is closed. */
+    .nav-row { gap: 16px; }
+    .brand { width: 240px; }
+    .nav-links { gap: 16px; }
+    .nav-links > a:not(.nav-cta) { font-size: 9px; }
+    .header-controls { display: flex; align-items: center; gap: 10px; flex: 0 0 auto; }
+    .language-switch { display: flex; align-items: center; gap: 2px; border: 1px solid currentColor; border-radius: 2px; }
+    .language-link { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; padding: 0 8px; color: inherit; text-decoration: none; font-size: 11px; font-weight: 600; }
+    .language-link:hover { background: rgba(174,132,72,.2); }
+    .language-link[aria-current="page"] { color: var(--forest-950); background: var(--brass-light); }
+    .language-link:focus-visible { outline: 2px solid var(--brass-light); outline-offset: 3px; }
+    .language-short { display: none; }
+    @media (max-width: 1240px) {
+      html, body { overflow-x: clip; }
+      .site-header .nav-links { position: fixed; inset: 82px 0 auto; min-height: calc(100vh - 82px); max-height: calc(100dvh - 82px); overflow-y: auto; display: flex; flex-direction: column; align-items: stretch; gap: 0; padding: 28px 20px; color: var(--ink); background: var(--stone-50); transform: translateX(100%); transition: transform 240ms var(--ease); }
+      .site-header .nav-links.open { transform: translateX(0); }
+      .site-header .nav-links > a:not(.nav-cta) { padding: 18px 4px; border-bottom: 1px solid var(--stone-200); font-size: 12px; }
+      .site-header .nav-cta { margin-top: 24px; color: var(--white) !important; background: var(--forest-900) !important; }
+      .site-header .menu-toggle { display: block; flex: 0 0 auto; }
+    }
+    @media (max-width: 580px) {
+      .nav-row { gap: 8px; }
+      .brand { width: clamp(138px, 39vw, 210px); }
+      .header-controls { gap: 7px; }
+      .language-name { display: none; }
+      .language-short { display: inline; }
+      .language-link { padding: 0; }
+    }
   </style>
   <script>document.documentElement.classList.add('js');</script>
   <script type="application/ld+json">
@@ -831,7 +865,13 @@
         <a href="#founder">Founder</a>
         <a class="nav-cta" href="#contact">Request a discovery call</a>
       </nav>
+      <div class="header-controls">
+        <nav class="language-switch" aria-label="Website language">
+          <a class="language-link" href="./" lang="en" hreflang="en" aria-label="View this website in English" data-language-link aria-current="page"><span class="language-name">English</span><span class="language-short" aria-hidden="true">EN</span></a>
+          <a class="language-link" href="es.html" lang="es" hreflang="es" aria-label="Ver este sitio web en español" data-language-link><span class="language-name">Español</span><span class="language-short" aria-hidden="true">ES</span></a>
+        </nav>
       <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><span></span></button>
+      </div>
     </div>
   </header>
 
@@ -1283,6 +1323,15 @@
   </footer>
 
   <script>
+    // Preserve the visitor's current section when changing language.
+    document.querySelectorAll('[data-language-link]').forEach(link => {
+      const destination = link.getAttribute('href').split('#')[0];
+      const syncSection = () => { link.href = destination + window.location.hash; };
+      syncSection();
+      window.addEventListener('hashchange', syncSection);
+      link.addEventListener('click', syncSection);
+    });
+
     const header = document.getElementById('siteHeader');
     const menuToggle = document.getElementById('menuToggle');
     const navLinks = document.getElementById('navLinks');
@@ -1305,7 +1354,7 @@
       document.body.classList.toggle('menu-open', isOpen);
     });
     navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
-    window.addEventListener('resize', () => { if (window.innerWidth > 820) closeMenu(); });
+    window.addEventListener('resize', () => { if (window.innerWidth > 1240) closeMenu(); });
 
     const revealItems = [...document.querySelectorAll('.reveal')];
     const groupedParents = ['.outcome-grid', '.impact-grid', '.engagement-list', '.method-steps', '.vertical-grid', '.case-grid', '.credentials'];
