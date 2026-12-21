@@ -789,6 +789,32 @@
     .tax-support h3 { margin: 0; font-family: "Fraunces", serif; font-size: 25px; font-weight: 500; line-height: 1.2; }
     .tax-support > p { margin: 0; color: var(--muted); font-size: 13px; }
     @media (max-width: 580px) { .hero h1 { font-size: clamp(2.9rem, 12vw, 3.8rem); } .hero-credential { font-size: 12px; } .tax-support { grid-template-columns: 1fr; gap: 18px; padding: 24px 20px; } }
+
+    /* Clear service routes, with advisory leadership retained as the primary offer. */
+    .service-guide { position: relative; z-index: 2; margin-top: 38px; }
+    .service-guide > p { margin: 0 0 16px; color: var(--muted); font-size: 13px; }
+    .service-groups { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+    .service-group { padding: 24px; border: 1px solid var(--stone-300); background: var(--stone-50); }
+    .service-group h3 { margin: 0 0 12px; font-family: "Fraunces", serif; font-size: 24px; font-weight: 500; line-height: 1.15; }
+    .service-group p { margin: 0 0 18px; color: var(--muted); font-size: 13px; }
+    .service-group a, .support-scope a:not(.button) { color: var(--forest-900); text-underline-offset: 4px; }
+    .service-group a { display: inline-block; margin: 5px 12px 5px 0; font-size: 12px; font-weight: 600; }
+    .support-scope { position: relative; z-index: 2; margin-top: 28px; padding: 30px 32px; border: 1px solid var(--stone-300); background: var(--stone-50); }
+    .support-scope h3 { margin: 0 0 16px; font-family: "Fraunces", serif; font-size: 29px; font-weight: 500; line-height: 1.15; }
+    .support-scope h4 { margin: 22px 0 10px; font-size: 16px; }
+    .support-scope p, .support-scope li { color: var(--muted); font-size: 13px; }
+    .support-scope ul { padding-left: 20px; }
+    .support-scope li + li { margin-top: 8px; }
+    .support-scope .button { margin-top: 14px; }
+    .notary-disclosure { margin: 24px 0; padding: 20px; border: 2px solid var(--forest-900); background: var(--stone-100); }
+    .notary-disclosure p { margin: 0; color: var(--forest-950); font-size: 14px; font-weight: 700; }
+    .notary-disclosure p + p { margin-top: 14px; }
+    .notary-fees { width: 100%; border-collapse: collapse; font-size: 12px; }
+    .notary-fees th, .notary-fees td { padding: 12px 8px; border-bottom: 1px solid var(--stone-300); text-align: left; vertical-align: top; }
+    .notary-fees th { color: var(--forest-900); }
+    .notary-fees td:last-child { width: 105px; white-space: nowrap; }
+    @media (max-width: 820px) { .service-groups { grid-template-columns: 1fr; } }
+    @media (max-width: 580px) { .support-scope { padding: 24px 20px; } .notary-disclosure { padding: 16px; } .notary-fees th, .notary-fees td { padding-inline: 3px; } }
   </style>
   <script>document.documentElement.classList.add('js');</script>
   <script type="application/ld+json">
@@ -876,6 +902,41 @@
           "@type": "Service",
           "name": "Personal tax filings"
         }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Monthly bookkeeping & catch-up"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "LLC formation assistance"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Texas business compliance reporting"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "1099 preparation"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Notary services"
+        }
       }
     ]
   }
@@ -892,7 +953,7 @@
       </a>
       <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
         <a href="#difference">Our approach</a>
-        <a href="#engagements">Services</a>
+        <a href="#service-guide">Services</a>
         <a href="#method">Our process</a>
         <a href="#case-studies">Examples</a>
         <a href="#founder">Founder</a>
@@ -1055,6 +1116,14 @@
           <div><p class="eyebrow">How we work with your business</p><h2 class="display section-title">From financial foundations<br />to ongoing leadership.</h2></div>
           <p class="section-intro">Build a new finance function, restructure an existing one, or add experienced financial leadership. We begin with a Financial &amp; Process Diagnostic to define priorities and agree the right scope.</p>
         </div>
+        <div class="service-guide" id="service-guide" aria-label="Choose a service">
+          <p>Choose the support you need. Financial leadership remains our core work; everyday accounting, filings, and notary services have their own agreed scopes.</p>
+          <div class="service-groups">
+            <article class="service-group"><h3>Tax &amp; business compliance</h3><p>Personal and business returns, 1099 preparation, Texas reporting, and LLC formation assistance.</p><a href="#tax-compliance">Explore filing services</a><a href="#notary-services">Notary services</a></article>
+            <article class="service-group"><h3>Bookkeeping &amp; financial foundations</h3><p>Keep monthly records organized, resolve a backlog, or build the accounting and finance processes your business needs.</p><a href="#bookkeeping-support">Monthly bookkeeping</a><a href="#financial-foundation-build">Financial Foundation Build</a></article>
+            <article class="service-group"><h3>Fractional controller &amp; advisory</h3><p>Experienced financial oversight for growing and established businesses, with particular depth in construction.</p><a href="#fractional-controller">Explore ongoing leadership</a><a href="#investor-inquiry">Investor-side advisory</a></article>
+          </div>
+        </div>
         <div class="engagement-list">
           <article class="engagement featured reveal">
             <div class="engagement-index">01</div>
@@ -1068,7 +1137,7 @@
             <div class="engagement-fit"><strong>Best fit</strong>Businesses with disconnected systems, multiple entities, or an acquisition to integrate</div>
             <div class="engagement-price"><strong>Custom project scope</strong><small>Fee agreed before implementation</small></div>
           </article>
-          <article class="engagement reveal">
+          <article class="engagement reveal" id="fractional-controller">
             <div class="engagement-index">03</div>
             <div><h3><span>Ongoing financial leadership</span>Fractional Controller &amp; Advisory</h3><p>Experienced oversight of monthly close, financial reporting, cash flow, internal controls, and your accounting team. We work alongside ownership and existing staff under an agreed recurring scope.</p></div>
             <div class="engagement-fit"><strong>Best fit</strong>Businesses that need recurring financial leadership alongside their existing team</div>
@@ -1095,9 +1164,51 @@
           <p class="foundation-boundary"><strong>Client decisions remain with the client.</strong> You provide accurate records and authorized access, approve the system design and deliverables, and retain banking, payment, and filing approvals. An optional transition retainer can support the team after handoff.</p>
           <a class="button button-primary" href="#contact">Discuss your financial foundation <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         </div>
-        <aside class="tax-support" aria-labelledby="tax-support-title">
-          <div><p class="eyebrow">Additional support</p><h3 id="tax-support-title">Business &amp; personal tax filings</h3></div>
-          <p>Tax preparation and filing are available as separate services alongside our broader accounting and financial leadership work. We confirm the returns, records, review steps, and fee before starting.</p>
+        <aside class="tax-support" id="tax-compliance" aria-labelledby="tax-support-title">
+          <div><p class="eyebrow">Tax &amp; business compliance</p><h3 id="tax-support-title">Business &amp; personal tax filings</h3></div>
+          <p>Individual returns, including self-employment income, and business returns are quoted by the actual return, ownership, records, and complexity. Bookkeeping cleanup, payroll, and Texas reports are separate unless expressly included. You receive a written quote to approve before work begins.</p>
+        </aside>
+        <div class="support-scope" id="business-setup" aria-labelledby="business-setup-title">
+          <h3 id="business-setup-title">Business setup &amp; recurring filing support</h3>
+          <ul>
+            <li><strong>LLC formation assistance:</strong> Administrative support with formation filings and EIN applications using your approved information. Government fees are disclosed separately; an EIN is available directly from the IRS at no charge. Legal entity selection and custom legal documents belong with an attorney.</li>
+            <li><strong>Texas reporting:</strong> Public Information or Ownership Information Reports, franchise tax reporting, and sales tax filings, based on the entity's actual obligations and agreed filing periods.</li>
+            <li><strong>1099 preparation:</strong> Review of the records you supply, preparation of agreed information returns, and confirmation of recipient and filing responsibilities.</li>
+          </ul>
+          <p>Formation is only the first step. Add a separately scoped Financial Foundation Build for business-versus-personal banking workflows, accounting setup, expense approvals, invoicing, and a practical compliance calendar.</p>
+          <a class="button button-primary" href="#contact">Request a written service quote</a>
+        </div>
+        <aside class="support-scope" id="bookkeeping-support" aria-labelledby="bookkeeping-support-title">
+          <p class="eyebrow">Bookkeeping &amp; financial foundations</p><h3 id="bookkeeping-support-title">Monthly bookkeeping &amp; catch-up projects</h3>
+          <p>Recurring support can include transaction categorization, bank and credit-card reconciliations, a Profit &amp; Loss statement, and a Balance Sheet. Your written monthly scope defines the entities, accounts, transaction volume, reporting schedule, and records you provide.</p>
+          <p>Catch-up work and cleanup are quoted separately after reviewing the periods and condition of the records. Payroll processing, tax returns, payment execution, and controller-level oversight are not automatically included. Software subscriptions and third-party fees are identified before you approve the work.</p>
+          <a class="button button-primary" href="#contact">Discuss your bookkeeping needs</a>
+        </aside>
+        <aside class="notary-support support-scope" id="notary-services" aria-labelledby="notary-services-title">
+          <p class="eyebrow">Supporting service · Texas Notary Public</p>
+          <h3 id="notary-services-title">Notary services</h3>
+          <p>In-person appointments at our North Richland Hills office, in English or Spanish. Services include acknowledgments, oaths and affirmations, and copy certifications where legally permitted.</p>
+          <p>Bring valid government-issued photo identification and the complete document. Wait until the appointment to sign when the act requires the signature to be witnessed. Confirm any witness requirements beforehand. We do not certify copies of birth certificates or other recordable documents.</p>
+          <div class="notary-disclosure" role="note" aria-label="Notice about legal authority">
+            <p lang="en">I AM NOT AN ATTORNEY LICENSED TO PRACTICE LAW IN TEXAS AND MAY NOT GIVE LEGAL ADVICE OR ACCEPT FEES FOR LEGAL ADVICE.</p>
+            <p lang="es">NO SOY ABOGADA CON LICENCIA PARA EJERCER EL DERECHO EN TEXAS Y NO PUEDO DAR ASESORÍA LEGAL NI ACEPTAR HONORARIOS POR ASESORÍA LEGAL.</p>
+          </div>
+          <h4>Statutory maximum notary fees / Honorarios máximos legales de notarización</h4>
+          <p>These are Texas legal limits, not a fee per document page. We confirm the requested act and itemized fee before your appointment.</p>
+          <table class="notary-fees"><thead><tr><th scope="col">Service / Servicio</th><th scope="col">Maximum / Máximo</th></tr></thead><tbody>
+              <tr><td>Acknowledgment or proof of a written instrument: first signature / Reconocimiento o prueba de un instrumento escrito: primera firma</td><td>$10</td></tr>
+              <tr><td>Each additional signature on that acknowledgment / Cada firma adicional en ese reconocimiento</td><td>$1</td></tr>
+              <tr><td>Oath or affirmation, with certificate and seal / Juramento o afirmación, con certificado y sello</td><td>$10</td></tr>
+              <tr><td>Other certificates under seal / Otros certificados con sello</td><td>$10</td></tr>
+              <tr><td>Copies of records in the notary's office, per page / Copias de registros en la oficina, por página</td><td>$1</td></tr>
+              <tr><td>Taking a witness deposition, per 100 words / Toma de declaración de un testigo, por cada 100 palabras</td><td>$1</td></tr>
+              <tr><td>Swearing a deposition witness, certificate, seal and connected work / Juramento de un testigo para una declaración, certificado, sello y trabajo relacionado</td><td>$10</td></tr>
+              <tr><td>Protest of a bill or note, register and seal; other protests; certificate and seal to a protest / Protesto de letra o pagaré, registro y sello; otros protestos; certificado y sello de protesto</td><td>$4 each / c.u.</td></tr>
+              <tr><td>Each notice of protest / Cada aviso de protesto</td><td>$1</td></tr>
+              <tr><td>All other notarial acts not otherwise provided for / Otros actos de notarización no especificados</td><td>$10</td></tr>
+          </tbody></table>
+          <p><a href="https://www.sos.texas.gov/notary-and-apostille/notary-education-materials" target="_blank" rel="noopener">Source: Texas Secretary of State · Fees and advertising notices</a></p>
+          <a class="button button-primary" href="#contact">Request a notary appointment</a>
         </aside>
         <p class="pricing-note">A scoping diagnostic comes first; any diagnostic fee is agreed in advance. The project proposal sets a custom fixed fee, deliverables, milestones, exclusions, and responsibilities. Changes to scope require approval. Timing depends on scope, access, and record condition.</p>
       </div>
@@ -1250,6 +1361,9 @@
       <div class="shell faq-layout">
         <div class="faq-intro reveal"><p class="eyebrow">Before we speak</p><h2 class="display section-title">Clear scope. Experienced leadership.</h2><p class="section-intro">Understand the work, the responsibilities, and how we fit alongside your existing team.</p></div>
         <div class="faq-list">
+          <details class="reveal"><summary>Can you help form an LLC and set up its finances?</summary><p>Yes. Administrative formation assistance and EIN application support are available under a defined scope. Government fees are separate, and the IRS issues EINs free. Financial Foundation Build can then establish the accounting system, banking and expense workflows, invoicing, and compliance calendar. Legal structure advice and custom legal documents require an attorney.</p></details>
+          <details class="reveal"><summary>How do you price bookkeeping and filing services?</summary><p>We review the records and provide a written quote before work begins. The quote specifies the returns or periods, entities, accounts, transaction limits, deliverables, and exclusions. Cleanup and additional work require separate approval. Tax-preparation fees are based on scope, never on the amount of a refund.</p></details>
+          <details class="reveal"><summary>Do you offer notary appointments?</summary><p>Yes. Request an in-person appointment at our North Richland Hills office. Bring the complete document and valid government-issued photo identification. We confirm the requested act, witness requirements, and itemized fee before the appointment. See the <a href="#notary-services">notary service notice and Texas fee limits</a>. Notarization does not include legal advice or document selection.</p></details>
           <details class="reveal"><summary>What is Pacheco Advisory Group’s main focus?</summary><p>We build and restructure accounting and financial operations for businesses. That includes systems, processes, controls, reporting, and experienced leadership. We can build from scratch, strengthen an existing department, or provide ongoing controller and executive advisory support. Business and personal tax filings are available as separate supporting services.</p></details>
 
           <details class="reveal"><summary>Do you work with businesses outside construction?</summary><p>Yes. Pacheco Advisory Group serves established and growing businesses across all industries. Accounting setup, finance-process rebuilds, close and reporting, fractional controller support, and tax filings are available beyond construction. Construction remains our specialization, including general contracting, multi-trade operations, and investor-side luxury development oversight.</p></details>
@@ -1275,7 +1389,7 @@
             <h2 class="display">Let’s discuss your business.</h2>
             <p>Tell us what you are building, what is no longer working, or where your team needs stronger financial leadership. We will discuss your current structure, priorities, and the right next step. Schedule below or prepare an email inquiry.</p>
             <dl class="contact-meta">
-              <div><dt>Format</dt><dd>Confidential discovery conversation</dd></div>
+              <div><dt>Format</dt><dd>Year-round · Office by appointment &amp; virtual consultations</dd></div>
               <div><dt>Office</dt><dd>4925 Davis Blvd, Suite 223<br />North Richland Hills, TX 76180</dd></div>
               <div><dt>Phone</dt><dd><a href="tel:+14696237844">469-623-7844</a></dd></div>
               <div><dt>Languages</dt><dd>English &amp; Spanish</dd></div>
@@ -1333,7 +1447,7 @@
         <details class="email-alternative reveal">
           <summary>Prefer email? Prepare a written inquiry</summary>
           <form class="inquiry-form" id="inquiryForm">
-            <div class="form-head"><strong>Tell us what you need</strong><span>For business services or personal tax filings, this form opens an email draft for your review.</span></div>
+            <div class="form-head"><strong>Tell us what you need</strong><span>For advisory, bookkeeping, filings, business setup, or notary appointments, this form opens an email draft for your review.</span></div>
             <p class="investor-callout">Do not include Social Security numbers, tax identifiers, bank credentials, or financial documents here. We will arrange a secure exchange after confirming the service and scope.</p>
             <div class="field-grid">
               <div class="field"><label for="name">First &amp; last name *</label><input id="name" name="name" type="text" autocomplete="name" required /></div>
@@ -1341,10 +1455,10 @@
             </div>
             <div class="field-grid">
               <div class="field"><label for="email">Email address *</label><input id="email" name="email" type="email" autocomplete="email" required /></div>
-              <div class="field"><label for="engagement">Engagement of interest</label><select id="engagement" name="engagement"><option value="Not sure yet">Not sure yet</option><option>Financial Foundation Build</option><option>Financial &amp; Process Diagnostic</option><option>Financial Restructuring &amp; Integration</option><option>Executive Financial Advisory</option><option>Accounting &amp; Finance Support</option><option>Fractional Controller &amp; Advisory</option><option>Business Tax Filings</option><option>Personal Tax Filings</option><option>Investor-Side Owner’s Representation</option></select></div>
+              <div class="field"><label for="engagement">Engagement of interest</label><select id="engagement" name="engagement"><option value="Not sure yet">Not sure yet</option><option>Financial Foundation Build</option><option>Financial &amp; Process Diagnostic</option><option>Financial Restructuring &amp; Integration</option><option>Executive Financial Advisory</option><option>Accounting &amp; Finance Support</option><option>Fractional Controller &amp; Advisory</option><option>Business Tax Filings</option><option>Personal Tax Filings</option><option>Monthly Bookkeeping &amp; Catch-Up</option><option>LLC Formation Assistance</option><option>Texas Business Compliance</option><option>1099 Preparation</option><option>Notary Services</option><option>Investor-Side Owner’s Representation</option></select></div>
             </div>
             <div class="field"><label for="language">Preferred language</label><select id="language" name="language"><option>English</option><option>Español</option></select></div>
-            <div class="field"><label for="message">What would you like help with?</label><textarea id="message" name="message" placeholder="Briefly describe your business, finance processes, or tax-filing need. Please leave out sensitive financial and identity information."></textarea></div>
+            <div class="field"><label for="message">What would you like help with?</label><textarea id="message" name="message" placeholder="Briefly describe the service or support you need. Please leave out sensitive financial and identity information."></textarea></div>
             <div class="form-actions">
               <button class="button button-primary" type="submit">Open email draft <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
               <p class="form-note">This opens your email app with the inquiry prepared. You review it before sending.</p>
@@ -1509,7 +1623,7 @@
         `Engagement: ${data.get('engagement')}`,
         `Preferred language: ${data.get('language')}`,
         '',
-        'Business or personal tax-filing need:',
+        'Requested service and support:',
         data.get('message') || 'Not provided'
       ].join('\n');
       formStatus.textContent = 'Your email application is opening with the inquiry prepared.';
